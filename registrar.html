@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar General's Department | GovGuide 🇱🇰</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { brand: { light: '#d2a74c', DEFAULT: '#b4862b', dark: '#8b6720' }, accent: { DEFAULT: '#0e1b4d', light: '#1e327a' } }, fontFamily: { sans: ['Outfit', 'sans-serif'], body: ['Inter', 'sans-serif'] } } } };
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="antialiased bg-slate-50 text-slate-800">
+    <nav id="navbar" class="fixed w-full z-50 glass-nav py-4 transition-all">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Emblem_of_Sri_Lanka.svg"
+                    alt="Sri Lanka Emblem" class="h-10 w-auto">
+                <a href="index.html" class="flex flex-col"><span
+                        class="text-xl font-bold font-sans text-accent leading-tight">GovGuide</span><span
+                        class="text-[10px] font-bold text-brand uppercase">Sri Lanka</span></a>
+            </div>
+            <div class="hidden md:flex space-x-6 items-center font-sans font-medium text-sm">
+                <a href="index.html" class="text-slate-600 hover:text-accent">Home</a>
+                <a href="motor-traffic.html" class="text-slate-600 hover:text-accent">Motor Traffic</a>
+                <a href="registration.html" class="text-slate-600 hover:text-accent">NIC/Registration</a>
+                <a href="immigration.html" class="text-slate-600 hover:text-accent">Immigration</a>
+                <a href="registrar.html" class="text-brand border-b-2 border-brand py-1">Registrar General</a>
+                <a href="contact.html"
+                    class="bg-accent text-white px-5 py-2 rounded-full hover:bg-brand transition-colors"><i
+                        class="fa-solid fa-headset mr-2"></i> Support</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-2xl text-accent"><i
+                    class="fa-solid fa-bars"></i></button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 absolute w-full shadow-xl">
+            <div class="px-4 py-5 space-y-4 font-sans font-medium flex flex-col">
+                <a href="index.html" class="text-slate-700">Home</a>
+                <a href="registrar.html" class="text-brand">Registrar General</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="page-hero bg-accent">
+        <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=1920"
+            alt="Registrar General" class="opacity-30" />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-50 to-transparent z-10"></div>
+        <div class="relative z-20 text-center px-4 mt-20 reveal">
+            <div
+                class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-brand/20 backdrop-blur-md border border-brand/50 mb-6 text-brand text-3xl">
+                <i class="fa-solid fa-file-signature"></i>
+            </div>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-sans font-bold text-white mb-4 drop-shadow-lg">Registrar
+                General's Dept</h1>
+            <p class="text-lg text-slate-200 font-light max-w-2xl mx-auto drop-shadow-md">Civil Registers: Birth,
+                Marriage, Death certificates and legal Land/Deed registrations.</p>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <section class="py-16 relative z-30 -mt-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Main -->
+                <div class="lg:col-span-2 space-y-8">
+                    <div class="bg-white rounded-3xl p-8 shadow-xl border border-slate-100 reveal stagger-1">
+                        <h2 class="text-2xl font-bold text-accent font-sans mb-4 flex items-center">
+                            <i class="fa-solid fa-baby mr-3 text-brand"></i> Requesting a Copy of Birth Certificate
+                        </h2>
+                        <div class="prose max-w-none text-slate-600">
+                            <p class="mb-4">Any person born in Sri Lanka can request certified copies of their birth
+                                certificate via the Divisional Secretariat or directly through central records.</p>
+
+                            <h4 class="font-bold text-slate-800 mt-6">How to Apply:</h4>
+                            <ul class="list-disc pl-5 space-y-2 mt-4 text-sm">
+                                <li>Obtain form B63 (Application for a Search of Registers and Certified Copies) from
+                                    any Divisional Secretariat.</li>
+                                <li>Fill necessary basic details such as Year of Registration, Division, Name, Father's
+                                    Name.</li>
+                                <li>Pay the required stamp fees. LKR 100 per certified copy.</li>
+                                <li>Submit to the respective Divisional Secretariat.</li>
+                            </ul>
+
+                            <h4 class="font-bold text-slate-800 mt-6 pt-6 border-t border-slate-100"><i
+                                    class="fa-solid fa-ring text-brand mr-2"></i> Marriage Certifications</h4>
+                            <p class="text-sm">Requirements are similar to Birth Certificates. Utilize form B121 for
+                                Marriage certificates application alongside the relevant stamp duty at the DS office
+                                where the marriage was officially recorded.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="space-y-8 lg:col-span-1 reveal stagger-2">
+                    <div class="bg-accent rounded-3xl p-8 text-white shadow-xl">
+                        <h3 class="text-xl font-bold font-sans mb-4"><i
+                                class="fa-solid fa-landmark mr-2 text-brand"></i> Headquarters</h3>
+                        <p class="text-sm text-slate-300">Registrar General's Department,<br>No 234/A3, Denzil
+                            Kobbekaduwa Mawatha,<br>Battaramulla, Sri Lanka.</p>
+                        <hr class="border-white/20 my-4">
+                        <p class="text-sm font-semibold flex items-center text-brand-light"><i
+                                class="fa-solid fa-envelope mr-2"></i> info@rgd.gov.lk</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t-4 border-brand text-gray-300 pt-10 pb-6 mt-10">
+        <div class="max-w-7xl mx-auto px-4 text-center text-sm">
+            <p>&copy; 2026 GovGuide Sri Lanka. Educational & Guidance Portal.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration of Persons | GovGuide 🇱🇰</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { brand: { light: '#d2a74c', DEFAULT: '#b4862b', dark: '#8b6720' }, accent: { DEFAULT: '#0e1b4d', light: '#1e327a' } }, fontFamily: { sans: ['Outfit', 'sans-serif'], body: ['Inter', 'sans-serif'] } } } };
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="antialiased bg-slate-50 text-slate-800">
+    <!-- Navbar (Simplified code for readability, identical logic to others) -->
+    <nav id="navbar" class="fixed w-full z-50 glass-nav py-4 transition-all">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Emblem_of_Sri_Lanka.svg"
+                    alt="Sri Lanka Emblem" class="h-10 w-auto">
+                <a href="index.html" class="flex flex-col"><span
+                        class="text-xl font-bold font-sans text-accent leading-tight">GovGuide</span><span
+                        class="text-[10px] font-bold text-brand uppercase">Sri Lanka</span></a>
+            </div>
+            <div class="hidden md:flex space-x-6 items-center font-sans font-medium text-sm">
+                <a href="index.html" class="text-slate-600 hover:text-accent">Home</a>
+                <a href="motor-traffic.html" class="text-slate-600 hover:text-accent">Motor Traffic</a>
+                <a href="registration.html" class="text-brand border-b-2 border-brand py-1">NIC/Registration</a>
+                <a href="immigration.html" class="text-slate-600 hover:text-accent">Immigration</a>
+                <a href="registrar.html" class="text-slate-600 hover:text-accent">Registrar General</a>
+                <a href="contact.html"
+                    class="bg-accent text-white px-5 py-2 rounded-full hover:bg-brand transition-colors"><i
+                        class="fa-solid fa-headset mr-2"></i> Support</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-2xl text-accent"><i
+                    class="fa-solid fa-bars"></i></button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 absolute w-full shadow-xl">
+            <div class="px-4 py-5 space-y-4 font-sans font-medium flex flex-col">
+                <a href="index.html" class="text-slate-700">Home</a>
+                <a href="registration.html" class="text-brand">NIC/Registration</a>
+                <a href="immigration.html" class="text-slate-700">Immigration</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="page-hero bg-accent">
+        <img src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?auto=format&fit=crop&q=80&w=1920"
+            alt="Registration Dept" class="opacity-30" />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-50 to-transparent z-10"></div>
+        <div class="relative z-20 text-center px-4 mt-20 reveal">
+            <div
+                class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-brand/20 backdrop-blur-md border border-brand/50 mb-6 text-brand text-3xl">
+                <i class="fa-solid fa-id-card"></i>
+            </div>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-sans font-bold text-white mb-4">Registration of Persons
+            </h1>
+            <p class="text-lg text-slate-200 font-light max-w-2xl mx-auto">National Identity Cards, Renewals, and the
+                smart ID process.</p>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <section class="py-16 relative z-30 -mt-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Main -->
+                <div class="lg:col-span-2 space-y-8">
+                    <div class="bg-white rounded-3xl p-8 shadow-xl border border-slate-100 reveal stagger-1">
+                        <h2 class="text-2xl font-bold text-accent font-sans mb-4 flex items-center">
+                            <i class="fa-solid fa-fingerprint text-brand mr-3"></i> Smart NIC Issuance
+                        </h2>
+                        <div class="prose max-w-none text-slate-600">
+                            <p class="mb-4">The new Sri Lankan Smart Identity Card captures biometric data and stores it
+                                securely. Every citizen over 15 years old must obtain an NIC.</p>
+                            <h4 class="font-bold text-slate-800 mt-6">General Requirements:</h4>
+                            <ul class="list-disc pl-5 space-y-2 mt-4">
+                                <li>Duly filled Form DRP/V/1.</li>
+                                <li>Original Birth Certificate (Issued within 6 months ideally).</li>
+                                <li>Five colored identical passport size photographs.</li>
+                                <li>Grama Niladhari certificate, authenticated by the Divisional Secretariat.</li>
+                            </ul>
+                            <div class="mt-6 p-4 bg-blue-50 border-l-4 border-accent text-accent">
+                                <i class="fa-solid fa-info-circle mr-2"></i><strong>Important:</strong> One-day service
+                                allows applicants to collect the printed NIC the same afternoon if documents are
+                                submitted before 12:00 PM.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="space-y-8 lg:col-span-1 reveal stagger-2">
+                    <div class="bg-accent rounded-3xl p-8 text-white shadow-xl">
+                        <h3 class="text-xl font-bold font-sans mb-4"><i
+                                class="fa-solid fa-building mr-2 text-brand"></i> Head Office Location</h3>
+                        <p class="text-sm text-slate-300">Department for Registration of Persons,<br>Suhurupaya, Sri
+                            Subhuthipura Road,<br>Battaramulla.</p>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-brand to-brand-dark rounded-3xl p-8 text-center shadow-xl">
+                        <i class="fa-solid fa-cloud-arrow-down text-4xl text-white mb-4"></i>
+                        <h3 class="text-white font-bold text-xl mb-4 text-sans">Download Forms</h3>
+                        <a href="#"
+                            class="block w-full py-3 px-4 bg-white text-brand font-bold rounded-lg hover:bg-slate-100 transition-colors">DRP/V/1
+                            Application <i class="fa-solid fa-download ml-2 text-xs"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t-4 border-brand text-gray-300 pt-10 pb-6 mt-10">
+        <div class="max-w-7xl mx-auto px-4 text-center text-sm">
+            <p>&copy; 2026 GovGuide Sri Lanka. Educational & Guidance Portal.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

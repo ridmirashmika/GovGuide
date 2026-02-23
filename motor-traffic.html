@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dept of Motor Traffic | GovGuide 🇱🇰</title>
+
+    <!-- Google Fonts & Font Awesome -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: { light: '#d2a74c', DEFAULT: '#b4862b', dark: '#8b6720' },
+                        accent: { DEFAULT: '#0e1b4d', light: '#1e327a' }
+                    },
+                    fontFamily: { sans: ['Outfit', 'sans-serif'], body: ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="antialiased font-body bg-slate-50 text-slate-800">
+
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 glass-nav py-4">
+        <!-- Exact same navbar as index.html -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Emblem_of_Sri_Lanka.svg"
+                        alt="Sri Lanka Emblem" class="h-12 w-auto drop-shadow-md">
+                    <a href="index.html" class="flex flex-col">
+                        <span
+                            class="text-xl font-bold font-sans text-accent tracking-tight leading-tight">GovGuide</span>
+                        <span class="text-xs font-semibold text-brand tracking-wider uppercase">Sri Lanka</span>
+                    </a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center font-sans font-medium text-sm">
+                    <a href="index.html" class="text-slate-600 hover:text-accent transition-colors">Home</a>
+                    <a href="motor-traffic.html" class="text-brand border-b-2 border-brand py-1 transition-colors">Motor
+                        Traffic</a>
+                    <a href="registration.html"
+                        class="text-slate-600 hover:text-accent transition-colors">NIC/Registration</a>
+                    <a href="immigration.html"
+                        class="text-slate-600 hover:text-accent transition-colors">Immigration</a>
+                    <a href="registrar.html" class="text-slate-600 hover:text-accent transition-colors">Registrar
+                        General</a>
+                </div>
+                <!-- Contact BTN Desktop -->
+                <div class="hidden md:flex">
+                    <a href="contact.html"
+                        class="bg-accent hover:bg-brand text-white text-sm font-semibold px-6 py-2.5 rounded-full transition-all duration-300 shadow-md hover:shadow-lg">
+                        <i class="fa-solid fa-headset mr-2"></i> Support
+                    </a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-accent focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-white/95 backdrop-blur-md border-t border-slate-200 absolute w-full shadow-xl">
+            <div class="px-4 py-5 space-y-4 font-sans font-medium">
+                <a href="index.html" class="block text-slate-700 hover:text-accent">Home</a>
+                <a href="motor-traffic.html" class="block text-brand">Department of Motor Traffic</a>
+                <a href="registration.html" class="block text-slate-700 hover:text-accent">Registration of Persons</a>
+                <a href="immigration.html" class="block text-slate-700 hover:text-accent">Immigration & Emigration</a>
+                <a href="registrar.html" class="block text-slate-700 hover:text-accent">Registrar General's Dept</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <header class="page-hero bg-accent">
+        <img src="https://images.unsplash.com/photo-1549315488-662584cfb771?auto=format&fit=crop&q=80&w=1920"
+            alt="Motor Traffic" class="opacity-40" />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-50 to-transparent z-10"></div>
+        <div class="relative z-20 text-center px-4 mt-20 reveal">
+            <div
+                class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-brand/20 backdrop-blur-md border border-brand/50 mb-6 text-brand text-3xl">
+                <i class="fa-solid fa-car"></i>
+            </div>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-sans font-bold text-white mb-4 drop-shadow-md">Department
+                of Motor Traffic</h1>
+            <p class="text-lg md:text-xl text-slate-200 font-light max-w-2xl mx-auto drop-shadow">Driving Licenses,
+                Vehicle Registration, and Transfers - Your complete guide to DMT processes.</p>
+        </div>
+    </header>
+
+    <!-- Content Section -->
+    <section class="py-16 relative z-30 -mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+                <!-- Main Content -->
+                <div class="lg:col-span-2 space-y-8">
+
+                    <div class="bg-white rounded-3xl p-8 shadow-xl border border-slate-100 reveal stagger-1">
+                        <h2 class="text-2xl font-bold text-accent font-sans mb-6 flex items-center">
+                            <i class="fa-solid fa-id-card text-brand mr-3"></i> Obtaining a Driving License
+                        </h2>
+                        <div class="prose max-w-none text-slate-600">
+                            <p class="mb-4">To obtain a driving license in Sri Lanka, you must follow the structured
+                                process outlined by the DMT.</p>
+                            <h4 class="font-bold text-slate-800 mt-6 mb-3">Requirements:</h4>
+                            <ul class="list-disc pl-5 space-y-2 mb-6 text-sm">
+                                <li>Original National Identity Card (NIC)</li>
+                                <li>Medical Certificate obtained from the NTMI (National Transport Medical Institute)
+                                </li>
+                                <li>Proof of address (Grama Niladhari certificate, utility bill)</li>
+                                <li>Age criteria: Minimum 18 years for light vehicles</li>
+                            </ul>
+
+                            <h4 class="font-bold text-slate-800 mb-3">Steps to Apply:</h4>
+                            <ol
+                                class="list-decimal pl-5 space-y-3 mb-6 bg-slate-50 p-6 rounded-xl border border-slate-100">
+                                <li><strong class="text-brand">Medical Exm:</strong> Secure a fitness certificate from
+                                    an NTMI branch.</li>
+                                <li><strong class="text-brand">Written Test:</strong> Register at Werahera or district
+                                    DMT offices and pass the written examination.</li>
+                                <li><strong class="text-brand">Learner's Permit:</strong> Obtain your L-Board permit to
+                                    practice driving.</li>
+                                <li><strong class="text-brand">Practical Test:</strong> After 3 months, schedule and
+                                    pass the practical driving test to receive your permanent license.</li>
+                            </ol>
+
+                            <a href="#"
+                                class="inline-flex items-center text-accent font-semibold hover:text-brand transition-colors"><i
+                                    class="fa-solid fa-download mr-2"></i> Download Application Form (MTA 30)</a>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-8 shadow-xl border border-slate-100 reveal stagger-2">
+                        <h2 class="text-2xl font-bold text-accent font-sans mb-6 flex items-center">
+                            <i class="fa-solid fa-file-invoice text-brand mr-3"></i> Vehicle Registration (1st
+                            Registration)
+                        </h2>
+                        <div class="prose max-w-none text-slate-600">
+                            <p class="mb-4">Registering a new or imported vehicle requires submission of accurate
+                                details and customs documentation to the DMT Head Office in Narahenpita.</p>
+                            <h4 class="font-bold text-slate-800 mt-6 mb-3">Required Documents:</h4>
+                            <ul
+                                class="list-disc pl-5 space-y-2 text-sm border-l-4 border-brand bg-slate-50 py-4 pl-8 rounded-r-xl">
+                                <li>MTA 2 Form (Application for Registration)</li>
+                                <li>Original Customs entries and prototype declaration</li>
+                                <li>Sales receipt from the authorized dealer</li>
+                                <li>Two recent passport-sized photographs</li>
+                                <li>Photocopy of NIC</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="space-y-8 lg:col-span-1 reveal stagger-3">
+
+                    <div class="bg-accent rounded-3xl p-8 text-white shadow-xl relative overflow-hidden">
+                        <div class="absolute top-0 right-0 -mt-4 -mr-4 w-24 h-24 bg-white/10 rounded-full blur-xl">
+                        </div>
+                        <h3 class="text-xl font-bold font-sans mb-4 flex items-center">
+                            <i class="fa-solid fa-clock mr-2 text-brand"></i> Office Hours
+                        </h3>
+                        <ul class="space-y-4 text-sm text-slate-300">
+                            <li class="flex justify-between border-b border-white/10 pb-2">
+                                <span>Mon - Fri</span>
+                                <span class="font-semibold text-white">8:30 AM - 4:15 PM</span>
+                            </li>
+                            <li class="flex justify-between border-b border-white/10 pb-2">
+                                <span>Weekends/Holidays</span>
+                                <span class="font-semibold text-brand">Closed</span>
+                            </li>
+                        </ul>
+                        <p class="mt-4 text-xs text-brand-light">* Cash counters usually close at 3:00 PM.</p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-8 shadow-xl border border-slate-100">
+                        <h3 class="text-xl font-bold text-accent font-sans mb-4">Fast Links</h3>
+                        <div class="space-y-3">
+                            <a href="#"
+                                class="block w-full text-center py-3 px-4 bg-slate-50 hover:bg-brand hover:text-white text-slate-700 font-medium rounded-xl transition-all border border-slate-200">Vehicle
+                                Revenue Renewals <i class="fa-solid fa-arrow-up-right-from-square ml-2 text-xs"></i></a>
+                            <a href="#"
+                                class="block w-full text-center py-3 px-4 bg-slate-50 hover:bg-brand hover:text-white text-slate-700 font-medium rounded-xl transition-all border border-slate-200">Check
+                                Number Plate Availability <i
+                                    class="fa-solid fa-arrow-up-right-from-square ml-2 text-xs"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-[#1e327a] to-[#0e1b4d] rounded-3xl p-8 text-center shadow-xl">
+                        <i class="fa-solid fa-phone-volume text-4xl text-brand mb-4"></i>
+                        <h3 class="text-white font-bold text-xl mb-2 font-sans">DMT Helpdesk</h3>
+                        <p class="text-slate-300 text-sm mb-6">Need assistance? Contact the department directly for
+                            urgent queries.</p>
+                        <a href="tel:0112694331"
+                            class="inline-block bg-white text-accent font-bold px-6 py-3 rounded-full hover:bg-brand hover:text-white transition-colors duration-300">
+                            011-2694331
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reuse Footer -->
+    <footer class="bg-gray-900 border-t-4 border-brand text-gray-300 pt-16 pb-8 font-sans">
+        <!-- Exact identical footer to index -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center text-sm font-body text-gray-500 gap-4">
+                <p>&copy; 2026 GovGuide Sri Lanka. Educational & Guidance Portal.</p>
+                <div class="flex space-x-6">
+                    <a href="index.html" class="hover:text-brand">Back to Home</a>
+                    <a href="contact.html" class="hover:text-brand">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

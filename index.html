@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GovGuide | 🇱🇰 Sri Lanka Government Service Portal</title>
+    <meta name="description" content="Centralized digital platform for reliable and updated information about Sri Lanka Government Services (Department of Motor Traffic, Registration of Persons, Immigration, and Registrar General's Department).">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            light: '#d2a74c',
+                            DEFAULT: '#b4862b',
+                            dark: '#8b6720'
+                        },
+                        accent: {
+                            DEFAULT: '#0e1b4d',
+                            light: '#1e327a'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        body: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="antialiased font-body bg-slate-50 text-slate-800">
+
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 glass-nav py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Emblem_of_Sri_Lanka.svg" alt="Sri Lanka Emblem" class="h-12 w-auto drop-shadow-md">
+                    <a href="index.html" class="flex flex-col">
+                        <span class="text-xl font-bold font-sans text-accent tracking-tight leading-tight">GovGuide</span>
+                        <span class="text-xs font-semibold text-brand tracking-wider uppercase">Sri Lanka</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center font-sans font-medium text-sm">
+                    <a href="index.html" class="text-brand border-b-2 border-brand py-1 transition-colors">Home</a>
+                    <a href="#services" class="text-slate-600 hover:text-accent transition-colors">Services</a>
+                    <a href="motor-traffic.html" class="text-slate-600 hover:text-accent transition-colors">Motor Traffic</a>
+                    <a href="registration.html" class="text-slate-600 hover:text-accent transition-colors">NIC/Registration</a>
+                    <a href="immigration.html" class="text-slate-600 hover:text-accent transition-colors">Immigration</a>
+                    <a href="registrar.html" class="text-slate-600 hover:text-accent transition-colors">Registrar General</a>
+                </div>
+
+                <!-- Contact BTN Desktop -->
+                <div class="hidden md:flex">
+                    <a href="contact.html" class="bg-accent hover:bg-brand text-white text-sm font-semibold px-6 py-2.5 rounded-full transition-all duration-300 shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-headset mr-2"></i> Support
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-accent focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur-md border-t border-slate-200 absolute w-full shadow-xl">
+            <div class="px-4 py-5 space-y-4 font-sans font-medium">
+                <a href="index.html" class="block text-brand">Home</a>
+                <a href="#services" class="block text-slate-700 hover:text-accent">Services Directory</a>
+                <a href="motor-traffic.html" class="block text-slate-700 hover:text-accent">Department of Motor Traffic</a>
+                <a href="registration.html" class="block text-slate-700 hover:text-accent">Registration of Persons</a>
+                <a href="immigration.html" class="block text-slate-700 hover:text-accent">Immigration & Emigration</a>
+                <a href="registrar.html" class="block text-slate-700 hover:text-accent">Registrar General's Dept</a>
+                <a href="contact.html" class="block mt-4 bg-accent text-white text-center py-3 rounded-lg"><i class="fa-solid fa-phone mr-2"></i> Contact Support</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1588661849767-f38b248a39df?auto=format&fit=crop&q=80&w=1920" alt="Colombo Skyline" class="w-full h-full object-cover object-bottom animate-[pulse_20s_ease-in-out_infinite]" />
+            <div class="hero-gradient"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 text-center">
+            <span class="reveal inline-block py-1.5 px-4 rounded-full bg-white/10 border border-white/20 backdrop-blur-sm text-brand font-semibold text-sm mb-6 uppercase tracking-widest shadow-lg">
+                <i class="fa-solid fa-star text-xs mr-2"></i> Official Central Portal
+            </span>
+            <h1 class="reveal stagger-1 text-5xl md:text-7xl font-sans font-bold text-white mb-6 leading-tight drop-shadow-xl">
+                Sri Lanka Government<br/> 
+                <span class="text-gradient">Service Guide</span>
+            </h1>
+            <p class="reveal stagger-2 max-w-3xl mx-auto text-lg md:text-xl text-slate-200 mb-10 font-light drop-shadow">
+                Your centralized digital platform for accurate, updated information on essential public services. Skip the queues, know the requirements, and get things done efficiently.
+            </p>
+            
+            <div class="reveal stagger-3 flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#services" class="bg-brand hover:bg-brand-dark text-white px-8 py-4 rounded-full font-semibold transition-all duration-300 shadow-[0_0_20px_rgba(180,134,43,0.4)] hover:shadow-[0_0_30px_rgba(180,134,43,0.6)] transform hover:-translate-y-1">
+                    Explore Services <i class="fa-solid fa-arrow-right ml-2"></i>
+                </a>
+                <a href="#how-it-works" class="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-full font-semibold transition-all duration-300 hover:shadow-lg transform hover:-translate-y-1">
+                    How it Works
+                </a>
+            </div>
+            
+            <!-- Quick search -->
+            <div class="reveal stagger-4 mt-16 max-w-2xl mx-auto backdrop-blur-md bg-white/10 p-2 rounded-full border border-white/20 shadow-2xl flex items-center">
+                <i class="fa-solid fa-search text-white/70 ml-4 mr-2"></i>
+                <input type="text" placeholder="Search for 'Passport', 'Driving License', 'Birth Certificate'..." class="w-full bg-transparent border-none text-white placeholder-white/70 focus:ring-0 focus:outline-none py-2 px-2 text-sm md:text-base">
+                <button class="bg-accent hover:bg-blue-900 text-white px-6 py-2 rounded-full font-medium transition-colors">Search</button>
+            </div>
+        </div>
+        
+        <!-- Bottom Wave Decor -->
+        <div class="absolute -bottom-1 left-0 w-full z-10 overflow-hidden leading-none">
+            <svg class="relative block w-[calc(100%+1.3px)] h-[50px] md:h-[100px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,121.32,201.5,115.39,242.72,112,283.47,105.8,321.39,56.44Z" fill="#f8fafc"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Main Departments / Services Section -->
+    <section id="services" class="py-24 bg-slate-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-brand font-bold uppercase tracking-widest text-sm mb-2">Government Departments</h2>
+                <h3 class="text-4xl md:text-5xl font-sans font-bold text-accent mb-4">Core Public Services</h3>
+                <div class="w-24 h-1 bg-brand mx-auto rounded-full"></div>
+                <p class="mt-6 text-slate-600 max-w-2xl mx-auto text-lg">
+                    Select a department below to find comprehensive application guides, required documents, fee structures, and download official forms.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Registration of Persons -->
+                <a href="registration.html" class="service-card reveal stagger-1 bg-white rounded-2xl p-6 flex flex-col items-center text-center relative group">
+                    <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black/60 rounded-2xl z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="w-full h-48 rounded-xl overflow-hidden mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?auto=format&fit=crop&q=80&w=800" alt="NIC" class="w-full h-full object-cover">
+                    </div>
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center text-white text-2xl -mt-14 z-20 shadow-lg border-4 border-white group-hover:bg-brand transition-colors">
+                        <i class="fa-solid fa-id-card"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-accent mt-4 mb-2 font-sans">Registration of Persons</h4>
+                    <p class="text-sm text-slate-500 mb-4 flex-grow">National Identity Card (NIC) issuance, renewals, and amendments.</p>
+                    <span class="text-brand font-medium text-sm border-b border-transparent group-hover:border-brand transition-all">View Requirements <i class="fa-solid fa-arrow-right ml-1 text-xs"></i></span>
+                </a>
+
+                <!-- Motor Traffic -->
+                <a href="motor-traffic.html" class="service-card reveal stagger-2 bg-white rounded-2xl p-6 flex flex-col items-center text-center relative group">
+                    <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black/60 rounded-2xl z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="w-full h-48 rounded-xl overflow-hidden mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1549315488-662584cfb771?auto=format&fit=crop&q=80&w=800" alt="Motor Traffic" class="w-full h-full object-cover">
+                    </div>
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center text-white text-2xl -mt-14 z-20 shadow-lg border-4 border-white group-hover:bg-brand transition-colors">
+                        <i class="fa-solid fa-car"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-accent mt-4 mb-2 font-sans">Dept of Motor Traffic</h4>
+                    <p class="text-sm text-slate-500 mb-4 flex-grow">Driving licenses, vehicle registrations, and transfer procedures.</p>
+                    <span class="text-brand font-medium text-sm border-b border-transparent group-hover:border-brand transition-all">View Requirements <i class="fa-solid fa-arrow-right ml-1 text-xs"></i></span>
+                </a>
+
+                <!-- Immigration -->
+                <a href="immigration.html" class="service-card reveal stagger-3 bg-white rounded-2xl p-6 flex flex-col items-center text-center relative group">
+                    <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black/60 rounded-2xl z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="w-full h-48 rounded-xl overflow-hidden mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=800" alt="Immigration" class="w-full h-full object-cover">
+                    </div>
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center text-white text-2xl -mt-14 z-20 shadow-lg border-4 border-white group-hover:bg-brand transition-colors">
+                        <i class="fa-solid fa-passport"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-accent mt-4 mb-2 font-sans">Immigration & Emigration</h4>
+                    <p class="text-sm text-slate-500 mb-4 flex-grow">Passports, visas, citizenship matters, and dual citizenship applications.</p>
+                    <span class="text-brand font-medium text-sm border-b border-transparent group-hover:border-brand transition-all">View Requirements <i class="fa-solid fa-arrow-right ml-1 text-xs"></i></span>
+                </a>
+
+                <!-- Registrar General -->
+                <a href="registrar.html" class="service-card reveal stagger-4 bg-white rounded-2xl p-6 flex flex-col items-center text-center relative group">
+                    <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black/60 rounded-2xl z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="w-full h-48 rounded-xl overflow-hidden mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800" alt="Registrar General" class="w-full h-full object-cover">
+                    </div>
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center text-white text-2xl -mt-14 z-20 shadow-lg border-4 border-white group-hover:bg-brand transition-colors">
+                        <i class="fa-solid fa-file-signature"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-accent mt-4 mb-2 font-sans">Registrar General's Dept</h4>
+                    <p class="text-sm text-slate-500 mb-4 flex-grow">Birth, marriage, and death certificates, plus land registrations.</p>
+                    <span class="text-brand font-medium text-sm border-b border-transparent group-hover:border-brand transition-all">View Requirements <i class="fa-solid fa-arrow-right ml-1 text-xs"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics / Info Section CTA -->
+    <section class="py-20 bg-accent relative overflow-hidden">
+        <!-- Overlay Pattern -->
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 32px 32px;"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-white/20">
+                <div class="reveal px-4 py-6">
+                    <div class="text-5xl font-bold text-brand mb-2 font-sans">100%</div>
+                    <div class="text-white text-sm uppercase tracking-wide">Accurate Information</div>
+                </div>
+                <div class="reveal stagger-1 px-4 py-6">
+                    <div class="text-5xl font-bold text-brand mb-2 font-sans">4</div>
+                    <div class="text-white text-sm uppercase tracking-wide">Main Departments</div>
+                </div>
+                <div class="reveal stagger-2 px-4 py-6">
+                    <div class="text-5xl font-bold text-brand mb-2 font-sans">24/7</div>
+                    <div class="text-white text-sm uppercase tracking-wide">Portal Access</div>
+                </div>
+                <div class="reveal stagger-3 px-4 py-6">
+                    <div class="text-5xl font-bold text-brand mb-2 font-sans"><i class="fa-solid fa-bolt"></i></div>
+                    <div class="text-white text-sm uppercase tracking-wide">Fast Guidelines</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t-4 border-brand text-gray-300 pt-16 pb-8 font-sans">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Emblem_of_Sri_Lanka.svg" alt="Emblem" class="h-14 w-auto brightness-0 invert">
+                        <div class="flex flex-col">
+                            <span class="text-2xl font-bold text-white tracking-tight leading-tight">GovGuide</span>
+                            <span class="text-xs font-semibold text-brand tracking-wider uppercase">Sri Lanka</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-400 mb-6 font-body leading-relaxed">
+                        The independent central guide designed to help Sri Lankan citizens efficiently navigate essential government services with clear, updated instructions.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand text-white transition-colors shadow-lg"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand text-white transition-colors shadow-lg"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand text-white transition-colors shadow-lg"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-white text-lg font-bold mb-6 font-sans">Key Departments</h4>
+                    <ul class="space-y-3 text-sm font-body">
+                        <li><a href="motor-traffic.html" class="hover:text-brand transition-colors flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-brand"></i> Motor Traffic</a></li>
+                        <li><a href="registration.html" class="hover:text-brand transition-colors flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-brand"></i> Registration of Persons</a></li>
+                        <li><a href="immigration.html" class="hover:text-brand transition-colors flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-brand"></i> Immigration & Emigration</a></li>
+                        <li><a href="registrar.html" class="hover:text-brand transition-colors flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-brand"></i> Registrar General's</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white text-lg font-bold mb-6 font-sans">Quick Links</h4>
+                    <ul class="space-y-3 text-sm font-body">
+                        <li><a href="index.html" class="hover:text-brand transition-colors flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-brand"></i> Home</a></li>
+                        <li><a href="#services" class="hover:text-brand transition-colors flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-brand"></i> Service Directory</a></li>
+                        <li><a href="#" class="hover:text-brand transition-colors flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-brand"></i> Download Forms</a></li>
+                        <li><a href="contact.html" class="hover:text-brand transition-colors flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-brand"></i> Contact & Support</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white text-lg font-bold mb-6 font-sans">Contact Information</h4>
+                    <ul class="space-y-4 text-sm font-body">
+                        <li class="flex items-start text-gray-400">
+                            <i class="fa-solid fa-location-dot mt-1.5 mr-3 text-brand text-lg"></i>
+                            <span>1919 Government Information Center,<br>Colombo, Sri Lanka</span>
+                        </li>
+                        <li class="flex items-center text-gray-400">
+                            <i class="fa-solid fa-phone mr-3 text-brand text-lg"></i>
+                            <a href="tel:1919" class="hover:text-brand">Dial 1919 (GIC)</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm font-body text-gray-500">
+                <p>&copy; 2026 GovGuide Sri Lanka. Educational & Guidance Portal.</p>
+                <div class="mt-4 md:mt-0 flex space-x-6">
+                    <a href="#" class="hover:text-brand">Privacy Policy</a>
+                    <a href="#" class="hover:text-brand">Terms of Use</a>
+                    <a href="#" class="hover:text-brand">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>

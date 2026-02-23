@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Immigration & Emigration | GovGuide 🇱🇰</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { brand: { light: '#d2a74c', DEFAULT: '#b4862b', dark: '#8b6720' }, accent: { DEFAULT: '#0e1b4d', light: '#1e327a' } }, fontFamily: { sans: ['Outfit', 'sans-serif'], body: ['Inter', 'sans-serif'] } } } };
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="antialiased bg-slate-50 text-slate-800">
+    <nav id="navbar" class="fixed w-full z-50 glass-nav py-4 transition-all">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Emblem_of_Sri_Lanka.svg"
+                    alt="Sri Lanka Emblem" class="h-10 w-auto">
+                <a href="index.html" class="flex flex-col"><span
+                        class="text-xl font-bold font-sans text-accent leading-tight">GovGuide</span><span
+                        class="text-[10px] font-bold text-brand uppercase">Sri Lanka</span></a>
+            </div>
+            <div class="hidden md:flex space-x-6 items-center font-sans font-medium text-sm">
+                <a href="index.html" class="text-slate-600 hover:text-accent">Home</a>
+                <a href="motor-traffic.html" class="text-slate-600 hover:text-accent">Motor Traffic</a>
+                <a href="registration.html" class="text-slate-600 hover:text-accent">NIC/Registration</a>
+                <a href="immigration.html" class="text-brand border-b-2 border-brand py-1">Immigration</a>
+                <a href="registrar.html" class="text-slate-600 hover:text-accent">Registrar General</a>
+                <a href="contact.html"
+                    class="bg-accent text-white px-5 py-2 rounded-full hover:bg-brand transition-colors"><i
+                        class="fa-solid fa-headset mr-2"></i> Support</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-2xl text-accent"><i
+                    class="fa-solid fa-bars"></i></button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 absolute w-full shadow-xl">
+            <div class="px-4 py-5 space-y-4 font-sans font-medium flex flex-col">
+                <a href="index.html" class="text-slate-700">Home</a>
+                <a href="immigration.html" class="text-brand">Immigration</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="page-hero bg-accent">
+        <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=1920"
+            alt="Immigration Dept" class="opacity-40" />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-50 to-transparent z-10"></div>
+        <div class="relative z-20 text-center px-4 mt-20 reveal">
+            <div
+                class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-brand/20 backdrop-blur-md border border-brand/50 mb-6 text-brand text-3xl">
+                <i class="fa-solid fa-passport"></i>
+            </div>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-sans font-bold text-white mb-4">Immigration & Emigration
+            </h1>
+            <p class="text-lg text-slate-200 font-light max-w-2xl mx-auto">Passports, Visas, Citizenship matters, and
+                Official documentation for international travel.</p>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <section class="py-16 relative z-30 -mt-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Main -->
+                <div class="lg:col-span-2 space-y-8">
+                    <div class="bg-white rounded-3xl p-8 shadow-xl border border-slate-100 reveal stagger-1">
+                        <h2 class="text-2xl font-bold text-accent font-sans mb-4 flex items-center">
+                            <i class="fa-solid fa-plane-departure text-brand mr-3"></i> Apply for a Passport
+                        </h2>
+                        <div class="prose max-w-none text-slate-600">
+                            <h4 class="font-bold text-slate-800 mt-6">All Sri Lankan citizens are eligible to apply for
+                                a Sri Lankan ordinary passport.</h4>
+                            <p class="mt-4"><strong>Required Documents:</strong></p>
+                            <ul class="list-none pl-0 space-y-3 mt-4">
+                                <li class="flex items-start"><i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i>
+                                    <span>Duly filled application Form (K 35A)</span></li>
+                                <li class="flex items-start"><i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i>
+                                    <span>Original Birth Certificate & Photocopy</span></li>
+                                <li class="flex items-start"><i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i>
+                                    <span>National Identity Card (NIC) & Photocopy</span></li>
+                                <li class="flex items-start"><i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i>
+                                    <span>Studio acknowledgement receipt for biometrics/photographs (from authorized
+                                        photography studios)</span></li>
+                            </ul>
+
+                            <h4 class="font-bold text-slate-800 mt-8 mb-3">Service Types & Fees:</h4>
+                            <div class="overflow-x-auto">
+                                <table class="w-full text-sm text-left border-collapse border border-slate-200">
+                                    <thead class="bg-slate-100 text-slate-700">
+                                        <tr>
+                                            <th class="px-4 py-3 border border-slate-200">Service Type</th>
+                                            <th class="px-4 py-3 border border-slate-200">Processing Time</th>
+                                            <th class="px-4 py-3 border border-slate-200">Fee (LKR)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="text-slate-600">
+                                        <tr>
+                                            <td class="px-4 py-3 border border-slate-200">One-Day Service</td>
+                                            <td class="px-4 py-3 border border-slate-200">Same working day</td>
+                                            <td class="px-4 py-3 border border-slate-200 font-semibold text-accent">
+                                                20,000/-</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="px-4 py-3 border border-slate-200">Normal Service</td>
+                                            <td class="px-4 py-3 border border-slate-200">Within 30 working days</td>
+                                            <td class="px-4 py-3 border border-slate-200 font-semibold text-accent">
+                                                5,000/-</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="space-y-8 lg:col-span-1 reveal stagger-2">
+                    <div class="bg-white rounded-3xl p-8 shadow-xl border border-slate-100">
+                        <h3 class="text-xl font-bold text-accent font-sans mb-4">Book Appointment</h3>
+                        <p class="text-sm text-slate-500 mb-6">Appointments for passport applications can be booked via
+                            the online portal to bypass crowds.</p>
+                        <a href="#"
+                            class="block w-full text-center py-3 bg-brand text-white font-medium rounded-xl hover:bg-brand-dark transition-all">
+                            Online Passport Portal <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t-4 border-brand text-gray-300 pt-10 pb-6 mt-10">
+        <div class="max-w-7xl mx-auto px-4 text-center text-sm">
+            <p>&copy; 2026 GovGuide Sri Lanka. Educational & Guidance Portal.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
